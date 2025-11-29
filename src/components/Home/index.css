@@ -1,0 +1,34 @@
+/* basic layout for Home */
+.home-bg {
+  min-height: 100vh;
+  background-image: url('https://assets.ccbp.in/frontend/react-js/ipl-dashboard-lg-bg.png');
+  background-size: cover;
+  background-position: center;
+  padding: 24px;
+  box-sizing: border-box;
+  font-family: 'Roboto', sans-serif;
+}
+
+.logo-heading {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #ffffff;
+  margin-bottom: 24px;
+}
+
+.ipl-logo {
+  width: 60px;
+}
+
+.app-title {
+  font-size: 28px;
+}
+
+.teams-list {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}

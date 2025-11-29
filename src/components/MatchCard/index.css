@@ -1,0 +1,36 @@
+.match-card {
+  background: rgba(255,255,255,0.06);
+  padding: 14px;
+  border-radius: 8px;
+  display:flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 140px;
+  color: #ffffff;
+}
+
+.match-top {
+  display:flex;
+  gap: 12px;
+  align-items:center;
+}
+
+.match-logo {
+  width: 60px;
+  height: 60px;
+  object-fit: contain;
+}
+
+.match-team {
+  font-weight: 600;
+}
+
+.match-bottom {
+  margin-top: 12px;
+  display:flex;
+  justify-content: space-between;
+  align-items:center;
+}
+
+.match-status.win { color: #b7ffb4; }
+.match-status.loss { color: #ffb4b4; }
